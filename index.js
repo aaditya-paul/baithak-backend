@@ -1,4 +1,4 @@
-require('dotenv').config();
+require("dotenv").config();
 
 const express = require("express");
 const http = require("http");
@@ -57,7 +57,7 @@ app.post("/token", async (req, res) => {
 
     // Generate unique identity to avoid conflicts
     const identity = `${participantName}-${Date.now()}`;
-    
+
     const at = new AccessToken(LIVEKIT_API_KEY, LIVEKIT_API_SECRET, {
       identity: identity,
       name: participantName,
@@ -76,7 +76,7 @@ app.post("/token", async (req, res) => {
     console.log(`✅ Token generated successfully`);
     console.log(`Token (first 50 chars): ${token.substring(0, 50)}...`);
     console.log(`===================\n`);
-    
+
     res.json({ token });
   } catch (error) {
     console.error("❌ Error generating token:", error);
