@@ -1,0 +1,48 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnp/
+.pnp.js
+
+# Environment
+.env
+.env.*.local
+
+# Build / coverage / output
+dist/
+build/
+coverage/
+reports/
+
+# Runtime / temp files
+*.log
+pids/
+*.pid
+*.pid.lock
+tmp/
+temp/
+.cache/
+uploads/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+
+# Databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Docker
+docker-compose.override.yml
+
+# Misc
+*.swp
